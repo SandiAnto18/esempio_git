@@ -58,7 +58,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1760541149675</updated>
-      <workItem from="1760541150740" duration="1675000" />
+      <workItem from="1760541150740" duration="2433000" />
     </task>
     <task id="LOCAL-00001" summary="una linea di codice">
       <option name="closed" value="true" />
@@ -68,7 +68,15 @@
       <option name="project" value="LOCAL" />
       <updated>1760542316130</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="una linea di codice">
+      <option name="closed" value="true" />
+      <created>1760542855512</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1760542855512</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
